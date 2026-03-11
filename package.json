@@ -21,7 +21,7 @@
     "@genkit-ai/ai": "^1.26.0",
     "@genkit-ai/core": "^1.26.0",
     "@genkit-ai/googleai": "^1.27.0",
-    "@google-cloud/storage": "^7.17.3",
+    "@google-cloud/storage": "^7.19.0",
     "@google/generative-ai": "^0.21.0",
     "@modelcontextprotocol/sdk": "^1.25.0",
     "@monaco-editor/react": "^4.7.0",
